@@ -1,0 +1,5 @@
+[
+  {"movie_id": 1, "title": "Space Odyssey", "duration": 140, "language": "English", "base_price": 800},
+  {"movie_id": 2, "title": "Monsoon Love", "duration": 125, "language": "Urdu", "base_price": 700},
+  {"movie_id": 3, "title": "Laugh Riot", "duration": 110, "language": "English", "base_price": 750}
+]
