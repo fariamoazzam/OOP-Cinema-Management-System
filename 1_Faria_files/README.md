@@ -6,7 +6,7 @@ get a ticket receipt. Built for our OOP lab using **OOP**, **file handling** and
 ## Team
 | Member | Sprint 1 work |
 |---|---|
-| Team Leader | Booking class (double-booking prevention), seat map page, project setup |
+| Faria | Booking class (double-booking prevention), seat map page, project setup |
 | Asfa | File manager (JSON), receipts, data files |
 | Noor | Seat classes, Movie, Show, Customer |
 
